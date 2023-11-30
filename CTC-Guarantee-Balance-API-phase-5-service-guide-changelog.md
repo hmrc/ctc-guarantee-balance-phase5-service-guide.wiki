@@ -1,5 +1,9 @@
 Learn about changes to the guide.
 
+# 30 November 2023
+
+- Added new section [Navigating CTC Guarantee Balance API v2.0 documentation](https://developer.service.hmrc.gov.uk/guides/ctc-guarantee-balance-phase5-service-guide/#navigating-ctc-guarantee-balance-api-v2-0-documentation).
+
 # 11 October 2023
 
 - Added a link to NCTS5 key dates section in [NCTS5 technical interface specification](https://developer.service.hmrc.gov.uk/guides/ctc-traders-phase5-tis/#ncts5-key-dates).
